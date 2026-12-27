@@ -12,8 +12,6 @@ Read Hypixel’s [Allowed Modifications](https://support.hypixel.net/hc/en-us/ar
 1. Install Fabric Loader for Minecraft 26.2.
 2. Put Fabric API, [owo-lib](https://modrinth.com/mod/owo-lib) 0.13.1+26.2 and the MpFinder jar in your `mods` folder.
 
-To build it yourself, install Java 25 and run `gradlew build` (`./gradlew build` on Mac or Linux). The jar is in `build/libs/`.
-
 ## Quick start
 
 1. Set your slayer levels, for example `/talis slayer zombie 7`.
@@ -37,21 +35,10 @@ Run `/talis scan` again after you buy, craft or recombobulate something.
 | `/talis reset` | Clear your saved bag |
 | `/talis debug` | Show the last menu the mod saw, for bug reports |
 
-## Reading the results
-
-- **View** opens a Buy It Now auction.
-- **Bazaar** opens the Bazaar for a Recombobulator 3000.
-- **Recipe** shows how to upgrade something you own. The cost is an estimate of the other ingredients.
-
-## Limitations
-
-- Only slayer requirements are checked, not collections, skills or dungeon levels.
-- Prices change quickly, so an auction may be gone when you click it.
-- Open your Abiphone once so the mod can read your contact count, and again after adding contacts.
-
 ## Data sources
 
 Hypixel’s public API and the NotEnoughUpdates item repository.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
